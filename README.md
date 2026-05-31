@@ -15,7 +15,7 @@ server components or at module top-level, with **no `typeof window` guards**.
 ## Install
 
 ```sh
-npm install github:fortuneflick/admaxxer-pixel
+npm install @admaxxer/pixel
 ```
 
 ## Quick start

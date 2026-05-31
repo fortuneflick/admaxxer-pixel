@@ -1,6 +1,6 @@
 {
   "name": "@admaxxer/pixel",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Admaxxer analytics SDK — SSR-safe initPixel + identify + track for framework apps (Next.js, Remix, SvelteKit, Nuxt, Vue, React).",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
@@ -10,7 +10,8 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.mjs",
       "require": "./dist/index.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": ["dist"],
   "repository": {
